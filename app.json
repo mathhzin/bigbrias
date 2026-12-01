@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Trabalho Filmes",
+    "slug": "trabalhofilmes",
+    "version": "1.0.0",
+    "platforms": ["ios", "android", "web"],
+    "assetBundlePatterns": ["**/*"]
+  }
+}
